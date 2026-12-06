@@ -14,7 +14,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "../aie_kernel_utils.h"
+#include <aie_kernels/aie_kernel_utils.h>
 #include <aie_api/aie.hpp>
 
 #define REL_WRITE 0

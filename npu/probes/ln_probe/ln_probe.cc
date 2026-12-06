@@ -3,7 +3,7 @@
 //   参数 (逐通道, int32): m1(Q12) m2(Q19) g10(Q10) b12(Q12) gq(Q12) —— 5*512 int32
 //   y: 512 int8
 #include <stdint.h>
-#include "aie_kernel_utils.h"
+#include <aie_kernels/aie_kernel_utils.h>
 #include <aie_api/aie.hpp>
 #include <aie_api/operators.hpp>
 
